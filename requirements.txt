@@ -1,0 +1,17 @@
+alibi
+lazypredict
+scikit-learn
+contractions
+textstat
+pdpbox==0.2.0
+eli5
+shap
+lime
+pandas
+numpy
+nltk
+textblob
+matplotlib
+seaborn
+tqdm
+beautifulsoup4
