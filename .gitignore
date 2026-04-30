@@ -3,6 +3,9 @@
 *.json
 *.jsonl
 
+# Track the prepared dataset so the notebook can run without raw Yelp JSON files
+!balanced_dataset.csv
+
 # Python
 __pycache__/
 *.pyc
