@@ -6,7 +6,7 @@ Sentiment classification pipeline on the Yelp Reviews dataset using sentiment-aw
 
 ## Overview
 
-Standard sentiment analysis pipelines rely on raw text features alone. This project incorporates domain-specific sentiment knowledge during preprocessing using statistical methods (PMI, TF-IDF, Flesch Reading Ease, Gunning Fog Index) alongside standard features, lifting Random Forest accuracy from a 70% text-only baseline to 80% after GridSearchCV tuning.
+Standard sentiment analysis pipelines rely on raw text features alone. This project incorporates domain-specific sentiment knowledge during preprocessing using statistical methods (PMI, TF-IDF, Flesch Reading Ease, Gunning Fog Index) alongside standard features, lifting Random Forest accuracy from a 70% baseline (PMI score plus user and business star ratings) to 80% after GridSearchCV tuning.
 
 XAI techniques are applied post-training to explain model decisions at both global and instance levels.
 
@@ -67,7 +67,7 @@ A pre-built `balanced_dataset.csv` is included in the repo so the notebook can r
 | Model | Accuracy | F1 (macro) |
 |---|---|---|
 | PMI rule-based (no model) | 52% | 51% |
-| Logistic Regression on text features | 70% | 70% |
+| Random Forest baseline (PMI score, user and business star ratings) | 70% | 70% |
 | Random Forest with engineered features | 79% | 79% |
 | Random Forest + GridSearchCV | **80%** | **80%** |
 
