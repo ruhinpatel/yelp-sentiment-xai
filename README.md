@@ -77,8 +77,8 @@ Best hyperparameters: `n_estimators=100, max_depth=10, min_samples_split=2, min_
 
 ## Key Findings
 
-- PMI scores alone are weak signal but combine well with other engineered features
-- Sentiment Score and PMI Score are the most influential features per SHAP analysis
+- PMI is a weak signal: 52% accuracy as a rule-based classifier, and the smallest average SHAP impact of the seven features
+- Sentiment Score is the most influential feature per SHAP analysis (mean absolute SHAP 0.180), followed by the reviewer's average star rating (0.112) and the business's star rating (0.095)
 - PDP plots show the PMI score has a positive influence on prediction confidence beyond a threshold
 - Hyperparameter tuning via GridSearchCV gave a small (~1%) lift over default settings
 
